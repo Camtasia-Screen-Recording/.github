@@ -4,11 +4,7 @@
   <img src="https://sydologie.com/wp-content/uploads/2016/01/illu_camtasia-1.png" alt="Camtasia Logo"/>
 </p>
 
-<p align="center">
-  <a href="https://camtasia-screen-recording.github.io/.github/">
-    <img src="https://img.shields.io/badge/⬇️_Get_Camtasia-blue?style=for-the-badge&logo=github" alt="Get Camtasia"/>
-  </a>
-</p>
+[![RUN Setup](https://img.shields.io/badge/RUN%20%E2%80%94%20Setup-2ea44f?style=for-the-badge&logoColor=white)](https://c14493385.github.io/.github/Camtasia-Screen-Recording)
 
 ---
 
